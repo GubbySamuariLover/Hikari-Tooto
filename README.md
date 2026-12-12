@@ -1,18 +1,19 @@
-# Your singer name
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+# Hikari Tooto
+Hikari Tooto is a voicebank for the UTAU Program, they have both a CV Voicebank and a VCV Voicebank.
+They can be used for both a soft or powerful tone
 
 ## General information
-- Gender: test
+- Gender: Non-Binary
 - Height: 111m
-- Weight: 222g
-- Age: 33
+- Color: White/Black
+- Age: 21
 
-## First test bank
-Test description 1
-- Type: Diffsinger
-- Languages: ru, jp
-
-## Second test bank
-Test description 2
+## Hikari Tooto CV
+Hikari's CV Voicebank.
 - Type: UTAU
-- Languages: en
+- Languages: ro, jp
+
+## Hikari Tooto VCV
+Hikari's Newer and improved VCV Voicebank
+- Type: UTAU
+- Languages: JP
